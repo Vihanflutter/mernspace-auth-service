@@ -1,6 +1,9 @@
 function login(username: string): string {
-    console.log(username);
-    return username;
+    const user = {
+        name: 'Deepak',
+    };
+    const name = user['name'];
+    return username + name;
 }
 
 login('oyecoder');

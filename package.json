@@ -131,7 +131,7 @@
     "lint-staged": {
         "*.ts": [
             "npm run lint:fix",
-            "prettier run format:fix"
+            "npm run format:fix"
         ]
     }
 }

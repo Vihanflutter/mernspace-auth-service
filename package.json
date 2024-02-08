@@ -52,6 +52,7 @@
         "globby": "^11.1.0",
         "graphemer": "^1.4.0",
         "has-flag": "^4.0.0",
+        "http-errors": "^2.0.0",
         "ignore": "^5.3.1",
         "import-fresh": "^3.3.0",
         "imurmurhash": "^0.1.4",
@@ -124,6 +125,7 @@
     "devDependencies": {
         "@types/dotenv": "^8.2.0",
         "@types/express": "^4.17.21",
+        "@types/http-errors": "^2.0.4",
         "@types/winston": "^2.4.4",
         "@typescript-eslint/eslint-plugin": "^6.20.0",
         "@typescript-eslint/parser": "^6.20.0",
